@@ -1,0 +1,4 @@
+@use '@angular/material' as mat;
+html { @include mat.theme((color:(primary:mat.$orange-palette,tertiary:mat.$red-palette),typography:Roboto,density:0)); }
+:root{--ink:#2d180d;--muted:#765d50;--line:#f0d8c8;--accent:#ff6a00;--accent-dark:#c84400;--accent-soft:#fff0e3;--warning:#c96b00;--danger:#bf3030;--success:#2f7655;background:#fffaf6;color:var(--ink);font-family:Roboto,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:linear-gradient(180deg,#fff8f1 0,#fffdfb 100%)}button,a{touch-action:manipulation}:focus-visible{outline:3px solid #ff9a52;outline-offset:2px}mat-form-field{width:100%}.mat-mdc-unelevated-button.mat-primary{--mdc-filled-button-container-color:var(--accent);--mdc-filled-button-label-text-color:#fff}
